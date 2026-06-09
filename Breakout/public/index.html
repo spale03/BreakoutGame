@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="sr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Breakout – ECS + FP</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <div id="gameContainer">
+    <canvas id="canvas" width="800" height="600" aria-label="Breakout igra"></canvas>
+
+    <div class="hud">
+      <div id="scoreBadge" class="badge">Poeni: 0</div>
+      <div id="livesBadge" class="badge">Životi: 3</div>
+    </div>
+
+    <div id="overlay" class="overlay">
+      <div class="modal">
+        <h2 id="modalTitle">Dobrodošli!</h2>
+        <p id="modalText">Kliknite za start.</p>
+        <div class="row" style="gap:10px; justify-content:center;">
+          <input id="playerName" type="text" maxlength="30" placeholder="Unesi ime" />
+        </div>
+
+        <div class="leaderboard" style="margin-top:12px;">
+          <h3 style="margin:8px 0;">Top 10</h3>
+          <ol id="leaderboardList"></ol>
+        </div>
+
+        <div class="row">
+          <button id="primaryBtn">Započni igru</button>
+          <button id="secondaryBtn" class="secondary" style="display:none;">Otkaži</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>👨‍💻 Breakout – ECS + Funkcionalno programiranje · © 2025</footer>
+
+
+</body>
+
+</html>
